@@ -1,11 +1,15 @@
-The cpl-library software is the result of years of research into coupled simulation of fluids.
+# CPL library overview
+
+Below is a very brief overview of CPL library, please see the [official website](http://www.cpl-library.org/) for documentation, tutorial and further information.
+
+The CPL library software is the result of years of research into coupled simulation of fluids.
 The software aims to remove the barrier to entry for new researchers in coupled simulation by providing a minimal set of functions which setup and exchange data between two codes.
 The software is open-source and compiled as a shared library (unix based systems only at the moment). 
 This can then be linked to any code (open or closed source) by writing custom sockets to package and utilise the exchanged data. 
-In the future, cpl-library will be provided with a number of pre-packaged computational fluid dynamics (CFD) and molecular dynamics (MD) codes.
+In the future, CPL library will be provided with a number of pre-packaged computational fluid dynamics (CFD) and molecular dynamics (MD) codes.
 
 
-The core code of cpl-library is complete and available to download.
+The core code of CPL library is complete and available to download.
 This is written in Fortran with a C/C++ wrapper and is not expected to change much from its current form.
 The CFD and MD code are assumed to be massively parallel, running on a number of processors communicating through the message passing interface (MPI).
 The supported setup is a domain decomposition, with MD near the wall and CFD further away.
