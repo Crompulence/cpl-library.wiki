@@ -24,14 +24,13 @@ This setup is general enough to support, as a special case, complete overlap bet
 
 Despite this limitation, the design of the coupling software means that more complex cases, (e.g. non-uniform grids, multiple MD or CFD domains) can be accommodated by simply changing the mapping module of the coupler.
 
-The project is currently under active development with a new team member ([Edu](https://www.researchgate.net/profile/Eduardo_Ramos_Fernandez)).
+The project is currently under active development as part of an [eCSE](https://www.archer2.ac.uk/ecse/) project led by ([Gavin Pringle](https://www.research.ed.ac.uk/en/persons/gavin-pringle)).
 The current project plan is as follows:
 
-* Generalise the build system (a complex problem as this requires support for MPI, fortran and C/C++ mixed build on a range of systems).
-* Develop an object oriented python wrapper.
-* Develop a unit testing framework for all functions as well as a complete set of coupled tests.
-* Setup a continuous integration testing system.
-* Provide a minimal example in the form of a trivial MD and CFD code.
-* Supply sockets for an open source MD and CFD code with complete instructions on how to run a coupled case.
+* Deploy CPL library on ARCHER2 and check scaling
+* Couple the latest stable LAMMPS and an up to date OpenFOAM version on ARCHER
+* Develop the mapping to allow multipe MD domains per CFD
+* Allow adaptive grid CFD to be linked to the MD code
+* Run a multi-phase case to explore bubble nucleation
 
 If you would like to discuss development of coupled simulation for a particular code or application, please get in touch.
